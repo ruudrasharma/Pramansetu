@@ -121,4 +121,4 @@ Stop and ask, rather than proceeding on inference, whenever a change would:
 - Change an access-control rule.
 - Touch anything under `docs/SECURITY.md`'s explicit scope.
 
-For everything else, proceed, document the assumption, and keep moving.
+For everything else, proceed, document the assumption, and keep moving forward.
